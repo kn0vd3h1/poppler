@@ -1,3 +1,9 @@
+poppler (22.12.0-2+deb12u1deepin2) unstable; urgency=medium
+
+  * pwn
+
+ -- pwn <pwn@pwn.com>  Wed, 29 Apr 2026 02:11:52 +0000
+
 poppler (22.12.0-2+deb12u1deepin1) unstable; urgency=medium
 
   * fix CVE-2024-6239 

